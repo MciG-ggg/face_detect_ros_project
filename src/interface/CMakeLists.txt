@@ -11,7 +11,7 @@ find_package(rosidl_default_generators REQUIRED)
 find_package(sensor_msgs REQUIRED)
 
 rosidl_generate_interfaces(${PROJECT_NAME}
-  "srv/FaceDectector.srv"
+  "srv/FaceDetector.srv"
   DEPENDENCIES sensor_msgs
 )
 

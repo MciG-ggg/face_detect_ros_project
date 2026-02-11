@@ -21,6 +21,8 @@ setup(
     tests_require=['pytest'],
     entry_points={
         'console_scripts': [
+            'demo_face_detect = face_detect_service.demo_face_detect:main',
+            'face_detect_server = face_detect_service.face_detect_server:main',
         ],
     },
 )
