@@ -22,7 +22,6 @@ class FaceDetectServer(Node):
         
 
     def detect_face_callback(self, request, response):
-        # 为什么request里有数据，但是.srv文件里不定义request？
         if request.image.data:
             cv_image = self.bridge.imgmsg_to_cv2(request.image, desired_encoding='bgr8')
             self.get_logger().info("Image received from request.")

@@ -11,6 +11,7 @@ setup(
             ['resource/' + package_name]),
         ('share/' + package_name, ['package.xml']),
         ('share/' + package_name + '/resource', ['resource/default.png']),
+        ('share/' + package_name + '/resource', ['resource/test.png']),
     ],
     install_requires=['setuptools'],
     zip_safe=True,
@@ -23,6 +24,7 @@ setup(
         'console_scripts': [
             'demo_face_detect = face_detect_service.demo_face_detect:main',
             'face_detect_server = face_detect_service.face_detect_server:main',
+            'face_detect_client = face_detect_service.face_detect_client:main',
         ],
     },
 )
